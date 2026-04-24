@@ -1,0 +1,14 @@
+/// <reference types="@rsbuild/core/types" />
+
+/** Version string injected at build time from package.json */
+declare const __APP_VERSION__: string;
+
+/**
+ * Imports the SVG file as a React component.
+ * @requires [@rsbuild/plugin-svgr](https://npmjs.com/package/@rsbuild/plugin-svgr)
+ */
+declare module '*.svg?react' {
+  import type React from 'react';
+  const ReactComponent: React.FunctionComponent<React.SVGProps<SVGSVGElement>>;
+  export default ReactComponent;
+}

@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.env
+.prettierrc
+.prettierignore
+eslint.config.mjs
+postcss.config.mjs
+rstest.config.ts
+tests
+README.md
+AGENTS.md
+Dockerfile
+.dockerignore
